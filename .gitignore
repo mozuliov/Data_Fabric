@@ -1,0 +1,14 @@
+# Obsidian files
+.obsidian/
+
+# Copilot folder
+copilot/
+
+# Working folder
+working/
+
+# Common ignores
+node_modules/
+.DS_Store
+*.log
+.env*
