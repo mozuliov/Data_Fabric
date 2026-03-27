@@ -1,0 +1,309 @@
+Case Study: NextGen Digital Transformation
+Initiativ e (Vodafone)
+2 December 2024 - ID G00 753540 - 13 min r ead
+By: Procur ement Resear ch Team
+Initiativ es: Procur ement Digital Transformation ; Procur ement F unctional Design and
+Leadership ; Sour cing and Pr ocur ement
+Procur ement struggles t o secur e technology inv estments fr om the
+enterprise. Pr ocur ement leaders can mak e a mor e compelling
+business case for technology b y ﬁrst orienting r oles and
+processes t owar d a clear business objectiv e, then sour cing
+remaining digital needs dir ectly fr om the business.
+Case Ov erview
+ProblemCompany Name:  Vodafone ■
+Industr y: Telecommunications ■
+Headquar ters Location:  Berkshir e, United
+Kingdom■
+Revenue:  €44.97 Billion (2020) ■
+Emplo yees: 92,866 ■
+Procur ement often struggles t o secur e inv estments for technology solutions fr om
+the or ganization — 71% of pr ocur ement leaders sa y the pr ocur ement function is a
+lower priority for technology inv estments r elativ e to other depar tments when setting
+the company ’s overall IT budget.■
+Procur ement’ s curr ent allocation of staff time and pr ocesses ar e not alwa ys
+maximally aligned t o the business’ goals or t o the highest-v alue activities.■
+Gartner, Inc. | G00753540 Page 1 of 13
+This research note is restricted to the personal use of .Action
+ResultsDeﬁne an Oper ating Model Nor th Star , a highly ambitious non-technology oper ating
+goal of the digital  transformation that deliv ers clear business and or ganization
+value. This goal will ser ve as the “ north star ” guiding the function ’s transformation
+strategy , along with speciﬁc oper ational and business metrics that underpin that
+goal.■
+Deplo y an Ideal Activity Model Gap Analysis, an in-depth r eview of wher e and how
+procur ement pr ofessionals spend their time acr oss diff erent activities and systems.
+Use this analysis t o assess pr actices but also oppor tunities acr oss teams and
+discr epancies between curr ent activities and the activities outlined in the cor e
+business model t o reach the nor th star goal.■
+Based on the r esults of the gap analysis e valuation, r epurpose pr ocur ement staff
+responsibilities t o align with the str ategic activities and goals that will driv e
+oper ational and commer cial outcomes, and r emo ve low-v alue activities not in the
+model.■
+Create a F uture of Digital Collabor ation Council, made up of categor y managers and
+representativ es fr om business mark ets ar ound the world, t o collabor ate on
+identifying digital capability needs and ideas that will bring the lar gest impact and
+fastest adoption acr oss the business.■
+Propose the business case for technology pur chases t o executiv e leadership with a
+Business-Oriented Digital Inv estment Pitch — pr oposals that explain the impact on
+oper ational ex cellence and v alue acceler ation in line with Nor th Star objectiv es, and
+how it builds on the impr ovements alr eady done via r ole and pr ocess impr ovements.■
+Procur ement at V odafone successfully built ex ecutiv e buy-in for , and secur ed, digital
+investments after ﬁrst identifying pr ocur ement r ole and pr ocess oppor tunities that
+would better align the function t o business goals using the non-technology
+appr oaches a vailable.■
+This focus on gr oundwork and foundation has allowed V odafone t o launch their
+Supply Chain Management (SCM) Contr ol Center — one centr alized place for
+Vodafone ’s 700+ pr ocur ement staff ar ound the world t o view business insights,
+spend analytics and risk analytics with a uniﬁed view .■
+Gartner, Inc. | G00753540 Page 2 of 13
+This research note is restricted to the personal use of .Problem
+Procur ement often struggles t o secur e inv estments for technology solutions fr om the
+organization. In a r ecent sur vey of pr ocur ement leaders, 71% sa y procur ement is a lower
+priority for technology inv estments r elativ e to other depar tments when setting the
+company ’s overall IT budget.1 When ask ed why it’ s so har d for pr ocur ement t o create a
+compelling business case t o leadership for a technology inv estment, two themes emer ge:
+Since the ROI t o the business is often unclear , many pr ocur ement pitches fail t o convince
+leadership of the business v alue a technology solution would bring t o the enterprise.
+Critical Components
+Deﬁned Oper ating Model Nor th Star
+Deﬁne business goals that ser ve as a Nor th Star t o guide pr ocur ement’ s transformation
+strategy t owar d objectiv es that the business v alues.
+When appr oaching digital inv estments, many or ganizations focus chieﬂy on the
+capabilities of the technology and how it contributes t o procur ements’ goals and metrics
+around cost, speed, quality , etc. This often fails t o convince leadership t o inv est because
+they miss the connection between pr ocur ement metrics and enterprise v alue.
+At the outset of their tr ansformation journe y, Vodafone deﬁned a nontechnology  business
+oper ating model goal t o ser ve as the “Nor th Star ” throughout their journe y, guiding each
+step of the pr ocess t o ensur e every decision or change made was intentionally mo ving
+the function closer t o that deﬁned goal (see Figur e 1).The SCM Contr ol Center deplo ys robotic pr ocess aut omation t o addr ess r outine
+tasks and ar tiﬁcial intelligence, machine learning, and data visualization t ools t o
+advance pr ocur ement’ s analytical capabilities t o mor e quickly identify pr ocess
+bottlenecks and impr ovement oppor tunities.2■
+In all, 90.6% of all supplier contr acts meet V odafone ’s “Happ y Contr act” standar ds —
+a metric of supplier per formance and accountability against k ey contr actual terms
+that has signiﬁcantly r educed their risk exposur e.■
+Unknown ROI:  Beneﬁts gained fr om pr ocur ement technologies — such as r educed
+process cy cle times and better spend analytics — can be har d to quantify .■
+Unclear business v alue:  It’s not clear how the technology will impact the business’
+priorities, not just pr ocur ement priorities.■
+Gartner, Inc. | G00753540 Page 3 of 13
+This research note is restricted to the personal use of .Figure 1: Defined Operating Model Nor th Star
+Vodafone deﬁned their Nor th Star as faster v alue and risk identiﬁcation, and selected
+several metrics that underpin that goal. The metrics included Happ y Contr act (measur es
+supplier per formance and accountability against k ey contr actual terms), Happ y PO
+(measur es compliance/speed and fulﬁllment in pr ocessing pur chase or ders [POs]),
+quality , speed, Net Pr omoter Scor e (NPS), and pr oductivity .
+Vodafone used this Nor th Star concept t o keep the entir e transformation on-tr ack as a
+constant gut check, asking themselv es “Does this decision, pr ocess, technology , etc.
+explicitly mo ve the needle on Nor th Star metrics? ” By leading with a business model goal
+and tying e very mo ve towar d pursuit of that business goal, pr ocur ement at V odafone was
+able t o mak e the business v alue of their str ategies explicitly clear t o leadership, boosting
+executiv e buy-in.
+Gartner, Inc. | G00753540 Page 4 of 13
+This research note is restricted to the personal use of .Ideal Activity Model Gap Analysis
+Conduct a gap analysis of wher e and how pr ocur ement staff curr ently spend their time t o
+assess inefﬁciencies acr oss teams, and discr epancies between curr ent activities and ideal
+business model activities.
+In response t o the Nor th Star , procur ement leaders deﬁned a cor e business model (CBM)
+to suppor t reaching that goal, including what capabilities should be suppor ted b y their
+systems and pr ocesses, and what activities staff should be per forming. Befor e looking t o
+technology solutions, V odafone sought t o ﬁrst understand how their curr ent r oles and
+processes compar ed to this CBM (as the y described, “ getting their house in or der ﬁrst”).
+Vodafone began b y collecting information on the le vel of complexity , collabor ation, and
+time spent on diff erent activities (see Figur e 2).
+Figure 2: Ideal Activity Model Gap Analysis
+Gartner, Inc. | G00753540 Page 5 of 13
+This research note is restricted to the personal use of .Procur ement leaders conducted an in-depth analysis of wher e and how pr ocur ement staff
+currently spend their time, documenting time and ener gy spent acr oss diff erent activities,
+processes, and systems. Leaders collected information via 60-minute inter views with
+staff. They built a t ool t o visualiz e the r esults, mapping r esults on a matrix of complexity ,
+collabor ation, and time of each activity . The r esults ar e ﬁlter able, and can be drilled down
+by process, activity , task, person or team.
+With this analysis, pr ocur ement leaders wer e able t o identify wher e the y had the biggest
+gaps between how staff curr ently work ed and how V odafone belie ved the y should be
+working in the CBM.  For example, pr ocur ement leaders obser ved staff wer e spending  a
+surprisingly lar ge amount of their da y-to-da y time on things lik e supplier queries,
+processing POs, and doing r ework r esulting fr om inconsistent r epor ts between
+stak eholder functions such as legal, oper ations and ﬁnance.  Now pr ocur ement leadership
+had a clear view of the bottlenecks that pr evented staff fr om activities that dr ove the
+business’ priority of faster v alue and risk identiﬁcation.
+Goal-Dir ected Activity and Pr ocess Alignment
+Better align the function with Nor th Star business goals using nontechnology  levers ﬁrst,
+i.e., r ole and pr ocess impr ovements, based on the r esults of the gap analysis.
+Based on the r esults of the ideal activity gap analysis, pr ocur ement r epurposed staff and
+shifted r esponsibilities and implemented new pr ocesses t o addr ess the biggest ar eas of
+impr ovement.  Reor ganizing the function ’s structur e to better align with the CBM was
+essential for pr ocur ement at V odafone t o gain cr edibility and buy-in among the C-suite
+that pr ocur ement is dedicated t o the business’ goals, and inv estment in this function
+would only driv e Nor th Star business priorities fur ther.
+The gap analysis r evealed categor y managers wer e spending t oo much time wr apped up
+in pr ocessing POs, supplier queries, pur chase r equisitions, and other lower-v alue tactical
+activities. Meanwhile, the y spend v ery little time on higher-v alue activities that would help
+drive towar d the “time t o value and risk” Nor th Star , such as supplier risk e valuations,
+consultations with the business, or supplier per formance management.  To better align
+staff r oles with CBM activities, V odafone set up an offshor e suppor t center in India t o
+handle the mostly manual and time-consuming tactical work, gaining back 20% of
+categor y managers’ time, and shifted this new bandwidth t o risk-oriented activities (see
+Figur e 3).
+Gartner, Inc. | G00753540 Page 6 of 13
+This research note is restricted to the personal use of .Figure 3: Goal-Directed Activity Realignment
+The gap analysis also r evealed inefﬁciencies within pr ocesses and acr oss teams, leading
+procur ement t o implement se veral pr ocess efﬁciency impr ovements (see Table 1):
+Gartner, Inc. | G00753540 Page 7 of 13
+This research note is restricted to the personal use of .Table 1: Inefficiencies Identified and Process Impro vements Made
+Sour ce: Adapted fr om V odafone
+In addition t o gaining 20% of categor y managers’ bandwidth, these r ole and pr ocess
+impr ovements also allowed pr ocur ement t o extend their r emit. This allowed them t o
+create the space t o addr ess fur ther spend without incr easing the siz e of the function, thus
+managing big spend globally that was pr eviously r ogue spending b y the business.
+Aligning r oles and pr ocesses with V odafone ’s Nor th Star goal ﬁrst — befor e looking t o
+technology solutions — ser ves two critical purposes in building a str ong business case:
+The F uture of Digital Collabor ation Councils
+Identify business technology capability needs dir ectly fr om business r epresentativ es
+through cr oss-functional digital collabor ation councils.Inefficiency Identified Process Improvement Made
+Staff spent too much time responding to
+supplier queries on orders, invoices, etc.Implemented a supplier portal that gives
+suppliers self-service access to their
+account information.
+Operational procurement activities occupied
+a lot of Category Managers’ time they could
+be spending on higher-value activities.Shifted away the less strategic and less
+value-generating work to an offshore
+location.
+Different reporting channels between
+procurement and other business functions
+like shared services and finance resulted in
+incomplete or inconsistent requests
+between groups, requiring rework.Implemented one single source of truth that
+provides business insights, and intelligence
+across the organization for faster decision
+making hence reducing waste from repeated
+work and version control.
+Proves to leadership that pr ocur ement has pulled the a vailable lower-cost le vers ﬁrst
+to pursue the Nor th Star , and ar e not friv olously looking t o expensiv e technologies t o
+solve all pr oblems.■
+With smaller gaps left t o ﬁll, pr ocur ement has a much clear er view of the r emaining
+capability needs, allowing them t o mor e clearly ar ticulate t o leadership the speciﬁc
+business need a digital solution will ser ve.■
+Gartner, Inc. | G00753540 Page 8 of 13
+This research note is restricted to the personal use of .After setting the foundation for a Nor th-Star-oriented function, pr ocur ement then turned
+its attention t o identifying and e valuating possible technologies t o ﬁll capability needs.
+Rather than pr ocur ement identifying and pr oposing technologies, which can often seem
+disjointed fr om business needs, V odafone cr eated a F uture of Digital Collabor ation
+Council — a cr oss-functional gr oup of categor y managers and r epresentativ es fr om the
+largest business mark ets ar ound the world. The gr oup meets monthly t o submit and
+debate technology pr oposals, cr eating a contr olled pr ocess t o sour ce digital capability
+needs and solution ideas dir ectly fr om the business fr ontlines. (See Figur e 4).
+Figure 4: The F uture of Digital Collaboration Councils
+Gartner, Inc. | G00753540 Page 9 of 13
+This research note is restricted to the personal use of .During council sessions, any of the 10 t o 12 members can r aise an idea r elating t o a
+problem or need r ecogniz ed in their business ar ea, and then pitch a digital solution idea t o
+the gr oup. The gr oup then debates the pr oposal based on items such as the business
+need it ser ves, the scalability of the solution, the metrics it will aff ect, and the priority
+relativ e to other pr oposals. The individual who brings a pr oposal t o the gr oup sponsors
+the idea in the council. If the idea is appr oved b y leadership, the individual becomes par t
+of the implementation team driving the solution in their business ar ea. This boosts
+engagement among council members because individuals get t o be on the team working
+to see their idea implemented, and it also allows for much faster deliv ery. Vodafone has
+also seen gr eater user experience since business par tners see a trusted business
+representativ e driving the implementation.
+The council has cr eated a str onger business case for pr ocur ement when pitching digital
+solutions t o leadership. The council shows that pr ocur ement’ s technology inv estments
+are driv en dir ectly b y business needs and pr ovides an ongoing f eed int o procur ement’ s
+digital str ategy , reﬂecting changes in mark ets, r egulations or business r equir ements.
+Vodafone has also found that this contr olled pr ocess for identifying and v etting
+technology pr oposals has gr eatly r educed superﬂuous technology pr oposals because
+members see ther e is a high degr ee of scrutiny placed on ideas debated in the council ,
+and the y are held r esponsible for their pr oposals.
+Business-Oriented Digital Inv estment Pitch
+When pitching the business case for a pr oposed technology inv estment, highlight the
+nontechnology  steps alr eady tak en to align pr ocur ement with the Nor th Star , and tie the
+technology capabilities dir ectly t o driv ers of Nor th Star outcomes.
+When the y are ﬁnally r eady t o mak e a technology inv estment pitch t o leadership,
+procur ement ensur es the pitch is explicitly oriented ar ound the business’ Nor th Star goal.
+The submission template outlines the capability need  identiﬁed b y the business in the
+Future of Digital Collabor ation Council. It also points out steps alr eady tak en in impr oving
+role and pr ocess efﬁciencies t o meet goals in nontechnology  ways, and ties the pr oposed
+solution dir ectly t o a big business priority and what metrics it will aff ect (see Figur e 5).
+Gartner, Inc. | G00753540 Page 10 of 13
+This research note is restricted to the personal use of .Figure 5: Business-Oriented Digital Inv estment Pitch
+Vodafone ’s technology pitch cr eates a str onger , mor e compelling case for inv esting in
+procur ement technology because it tackles the typical hur dles t o securing inv estment in
+procur ement technologies. It focuses the pitch on the business-identiﬁed need the
+technology will ﬁll, as well as how the upfr ont work alr eady done has minimiz ed the
+investment r equir ed, thus boosting the technology ’s ROI.
+Gartner, Inc. | G00753540 Page 11 of 13
+This research note is restricted to the personal use of .Results
+Through its foundational work t o become maximumly aligned with the business’ goals
+using nontechnology  appr oaches ﬁrst, the pr ocur ement function has mor e successfully
+secur ed inv estments in technology fr om the or ganization. By implementing appr oaches
+such as r ole and pr ocess r edesigns, pr ocur ement has gained signiﬁcant buy-in and
+suppor t from V odafone leadership t o inv est in their technologies.  Procur ement at
+Vodafone curr ently deplo ys an arr ay of adv anced technologies such as r obotic pr ocess
+automation, ar tiﬁcial intelligence, machine learning, and adv anced data analytics and
+visualization, all gear ed towar d the business’ Nor th Star goal of faster time t o value and
+risk identiﬁcation. Now , 90.6% of all supplier contr acts meet their “Happ y Contr act”
+standar ds — a metric of supplier per formance and accountability against k ey contr actual
+terms that has signiﬁcantly r educed their risk exposur e.
+Recommendations
+Procur ement leaders looking t o mak e a str onger business case t o the or ganization for
+investment in pr ocur ement technologies should:
+About This Research
+We de veloped this case study t o describe V odafone ’s appr oach t o aligning its
+procur ement function ﬁrst t o business goals befor e identifying and pitching technology
+solutions t o leadership, allowing them t o mak e a much str onger business case t o
+leadership for inv estment in pr ocur ement technologies. It is based on extensiv e
+inter views with V odafone ’s Global Head of Supply Chain Management De velopment,
+Oper ations & Digital, and their Principal Manager of Ser vice Deliv ery Supply Chain
+Management De velopment & Oper ations, as well as r eviews of internal documentation
+provided b y Vodafone.Prove to executiv e leadership that pr ocur ement technologies ar e imper ative to
+meeting business needs b y ﬁrst pulling all a vailable nontechnology  levers t o help
+pursue that goal, such as r ealigning r oles and pr ocesses so that the r emaining gaps
+can only be ﬁlled with digital solutions.■
+Ensur e proposed pr ocur ement technologies tie explicitly t o a business need b y
+sour cing digital capability needs dir ectly fr om business r epresentativ es.■
+Help staff f eel par t of the tr ansformational journe y, not f earful of how changes ma y
+jeopar dize their r ole, b y aligning their de velopment objectiv es towar d the tar get r oles
+to help staff adapt int o their new r ole structur e.■
+Gartner, Inc. | G00753540 Page 12 of 13
+This research note is restricted to the personal use of .Recommended b y the Authors
+Business  Case  for Pr ocur ement  t o Secur e Inv estment  for AI T echnologies
+Making  the Right  Digital  Inv estments  for Pr ocur ement  ( Whitepaper)
+Case  Study:  Connection-Based  Div erse  Supplier  Ment orship  Model  (Humana)
+Case  Study:  Crisis-Ready  Risk  Mitigation  Dashboar d (E v enW atch*)
+Presentation Deck
+Pr esentation  Deck-  Case  Study:  NextGen  Digital  T r ansformation  Initiativ e ( V odafone)
+Evidence
+1 2021 Gar tner Pr ocur ement Resear ch Cohor t Technology P oll (n = 89 pr ocur ement
+professionals).
+2   V odafone  — T r ansforming  Pr ocur ement  Pr ocesses  With  Real-Time  Analytics ,
+Vodafone.
+© 2026 Gartner, Inc. and/or its afﬁliates. All rights r eser ved. Gar tner is a r egister ed tr ademark of
+Gartner, Inc. and its afﬁliates. This publication ma y not be r eproduced or distributed in any form
+without Gar tner's prior written permission. It consists of the opinions of Gar tner's Business and
+Technology Insights Or ganization, which should not be construed as statements of fact. While the
+information contained in this publication has been obtained fr om sour ces belie ved to be r eliable,
+Gartner disclaims all warr anties as t o the accur acy, completeness or adequacy of such information.
+Although Gar tner insights ma y addr ess legal and ﬁnancial issues, Gar tner does not pr ovide legal or
+investment advice and its insights should not be construed or used as such. Y our access and use of
+this publication ar e go verned b y Gar tner ' s Usage  P olicy . Gar tner prides itself on its r eputation for
+independence and objectivity . Its insights is pr oduced independently b y its Business and Technology
+Insights Or ganization without input or inﬂuence fr om any thir d par ty. For fur ther information, see "
+Guiding  Principles  on Independence  and Objectivity ." Gar tner insights ma y not be used as input int o or
+for the tr aining or de velopment of gener ative artiﬁcial intelligence, machine learning, algorithms,
+softwar e, or r elated technologies.
+Gartner, Inc. | G00753540 Page 13 of 13
+This research note is restricted to the personal use of .Table 1: Inefficiencies Identified and Process Impro vements Made
+Sour ce: Adapted fr om V odafoneInefficiency Identified Process Improvement Made
+Staff spent too much time responding to supplier queries on orders, invoices,
+etc.Implemented a supplier portal that gives suppliers self-service access to
+their account information.
+Operational procurement activities occupied a lot of Category Managers’
+time they could be spending on higher-value activities.Shifted away the less strategic and less value-generating work to an offshore
+location.
+Different reporting channels between procurement and other business
+functions like shared services and finance resulted in incomplete or
+inconsistent requests between groups, requiring rework.Implemented one single source of truth that provides business insights, and
+intelligence across the organization for faster decision making hence
+reducing waste from repeated work and version control.
+Gartner, Inc. | G00753540 Page 1A of 1A
+This research note is restricted to the personal use of .
